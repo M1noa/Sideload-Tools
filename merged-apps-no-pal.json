@@ -4,9 +4,324 @@
   "subtitle": "Auto-merged from 43 AltStore/ESign sources. Local cached URLs where available, PAL fields removed.",
   "description": "Same as the merged catalog but strips appID/marketplaceID/permissions (AltStore PAL) and nested versions arrays.",
   "iconURL": "https://avatars.githubusercontent.com/u/57844837",
-  "appCount": 14296,
+  "appCount": 14311,
   "sourceCount": 43,
   "apps": [
+    {
+      "name": "LEMOFM",
+      "type": 1,
+      "bundleID": "com.LEMO.LemoFM",
+      "bundleIdentifier": "com.LEMO.LemoFM",
+      "version": "2.6.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205080133",
+      "size": 116452107,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/LEMOFM_2.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Hevy",
+      "type": 1,
+      "bundleID": "com.hevyapp.hevy",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "version": "3.4.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205075500",
+      "size": 152797134,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Hevy_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Hevy_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "ShutEye",
+      "type": 1,
+      "bundleID": "health.sleep.sounds.tracker.alarm.calm",
+      "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+      "version": "3.6.5",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205072245",
+      "size": 643086517,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Bearable",
+      "type": 1,
+      "bundleID": "co.codeleap.bearable",
+      "bundleIdentifier": "co.codeleap.bearable",
+      "version": "1.0.619",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205072242",
+      "size": 69859448,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bearable_1.0.619_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Bearable_1.0.619_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Sofa",
+      "type": 1,
+      "bundleID": "com.astrio.Sofa",
+      "bundleIdentifier": "com.astrio.Sofa",
+      "version": "5.5",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205040446",
+      "size": 225418991,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Sofa_5.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "ProCCD",
+      "type": 1,
+      "bundleID": "com.yengshine.proccd",
+      "bundleIdentifier": "com.yengshine.proccd",
+      "version": "7.3",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205040436",
+      "size": 271117548,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ProCCD_7.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ProCCD_7.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "RiseSleep",
+      "type": 1,
+      "bundleID": "com.risesci.nyx",
+      "bundleIdentifier": "com.risesci.nyx",
+      "version": "0.1.658",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205034214",
+      "size": 136677847,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/RiseSleep_0.1.658_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "BreakZero",
+      "type": 2,
+      "bundleID": "com.noah.breakzero",
+      "bundleIdentifier": "com.noah.breakzero",
+      "version": "0.0.11",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205021435",
+      "size": 161607753,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/BreakZero_0.0.11_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/BreakZero_0.0.11_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with GodMode-UnlimitedCurrency",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noah.breakzero.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noah.breakzero.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Bedtime",
+      "type": 2,
+      "bundleID": "llc.greenfieldlabs.bedtimevsnightmares",
+      "bundleIdentifier": "llc.greenfieldlabs.bedtimevsnightmares",
+      "version": "1.8.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205021429",
+      "size": 96360725,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bedtime_1.8.0_GodMode-UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Bedtime_1.8.0_GodMode-UnlimitedCurrency_@thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with GodMode-UnlimitedCurrency",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/llc.greenfieldlabs.bedtimevsnightmares.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/llc.greenfieldlabs.bedtimevsnightmares.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "CarMechanicShopSimulator3D",
+      "type": 2,
+      "bundleID": "com.dmg.carmechanicshopsimulator",
+      "bundleIdentifier": "com.dmg.carmechanicshopsimulator",
+      "version": "1.5.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205014723",
+      "size": 160418114,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with UnlimitedCurrency",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Slopes",
+      "type": 1,
+      "bundleID": "com.consumedbycode.slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "version": "2026.21",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205013021",
+      "size": 106482679,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "Locket",
+      "type": 1,
+      "bundleID": "com.locket.Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "version": "2.76.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205011307",
+      "size": 100988684,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Locket_2.76.0_Gold_@thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Gold",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "GrowMe",
+      "type": 1,
+      "bundleID": "com.book.summaries.reading",
+      "bundleIdentifier": "com.book.summaries.reading",
+      "version": "1.5.0",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205005109",
+      "size": 167706012,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "PeakVisor",
+      "type": 1,
+      "bundleID": "ru.routes.peakvisor",
+      "bundleIdentifier": "ru.routes.peakvisor",
+      "version": "5.128",
+      "versionDate": "2026-12-05",
+      "fullDate": "20261205000834",
+      "size": 167835983,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
+    {
+      "name": "QrCode",
+      "type": 1,
+      "bundleID": "com.internet-rocks.codescanner",
+      "bundleIdentifier": "com.internet-rocks.codescanner",
+      "version": "2026.11.13",
+      "versionDate": "2026-12-04",
+      "fullDate": "20261204211508",
+      "size": 62004939,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/QrCode_2026.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/QrCode_2026.11.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+      "__source": "https://repository.apptesters.org",
+      "__mirrors": [],
+      "__stores": [
+        "AltStore"
+      ]
+    },
     {
       "name": "Endel",
       "type": 1,
@@ -1478,7 +1793,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
         "release_date": "2026-12-03T06:57:04Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 324684580,
         "track_name": "Spotify: Music and Podcasts"
       },
@@ -1663,12 +1978,12 @@
         {
           "name": "iCube",
           "bundleIdentifier": "com.joemattiello.iCube",
-          "version": "1.0.0-beta9-ios"
+          "version": "1.0.0-beta8-ios"
         },
         {
           "name": "iCube",
           "bundleIdentifier": "com.joemattiello.iCube",
-          "version": "1.0.0-beta8-ios"
+          "version": "1.0.0-beta7-ios"
         }
       ]
     },
@@ -1747,6 +2062,13 @@
       "__mirrors": [],
       "__stores": [
         "AltStore"
+      ],
+      "__hash_duplicates": [
+        {
+          "name": "iCube",
+          "bundleIdentifier": "com.joemattiello.iCube",
+          "version": "1.0.0-beta9-ios"
+        }
       ]
     },
     {
@@ -2122,7 +2444,7 @@
       "fullDate": "20261202045323",
       "size": 92862459,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Tripsy_3.10.12_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Tripsy_3.10.12_Premium_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Tripsy_3.10.12_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.tripsy.ios.png",
@@ -2801,7 +3123,7 @@
       "fullDate": "20261201101946",
       "size": 46073553,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Unblink_6.01_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Unblink_6.01_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Unblink_6.01_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.idevtal.Wallpapers.png",
@@ -2864,7 +3186,7 @@
       "fullDate": "20261201031652",
       "size": 62592678,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/rPlayer_8.1.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wangyuehuan.vrtef.png",
@@ -2885,7 +3207,7 @@
       "fullDate": "20261201015424",
       "size": 100005137,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Shapeyard_5.35_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
@@ -3454,7 +3776,7 @@
       },
       "version": "0.9.1",
       "date": "2026-11-30",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Aidoku.ipa",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
       "size": 15039389,
       "minOSVersion": "15.0",
       "buildVersion": "2",
@@ -4385,7 +4707,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v2.0.28)",
+          "label": "Needs Update (v2.0.32)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -4406,7 +4728,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.elf-audio.koala",
-        "latest_version": "2.0.28",
+        "latest_version": "2.0.32",
         "repo_version": "1.4156",
         "up_to_date": false,
         "update_available": true,
@@ -4414,8 +4736,8 @@
         "price": "$4.99",
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/koala-sampler-beat-maker/id1449584007",
-        "release_date": "2026-11-21T09:07:34Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "release_date": "2026-12-03T23:27:24Z",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1449584007,
         "track_name": "Koala Sampler \u2022 Beat Maker"
       },
@@ -4519,7 +4841,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/flex-iptv/id1182930255",
         "release_date": "2026-06-11T06:46:14Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1182930255,
         "track_name": "Flex IPTV"
       },
@@ -4633,7 +4955,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/toonme-ai-cartoon-face-maker/id1508120751",
         "release_date": "2026-07-31T08:11:01Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1508120751,
         "track_name": "ToonMe: AI Cartoon Face Maker"
       },
@@ -4746,7 +5068,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/brain-test-4-tricky-friends/id1642596906",
         "release_date": "2026-11-20T19:20:29Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1642596906,
         "track_name": "Brain Test 4: Tricky Friends"
       },
@@ -4859,7 +5181,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/brain-test-2-tricky-stories/id1509517244",
         "release_date": "2026-11-20T19:15:53Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1509517244,
         "track_name": "Brain Test 2: Tricky Stories"
       },
@@ -4980,7 +5302,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/six-pack-in-30-days-core-abs/id1338655056",
         "release_date": "2026-11-20T09:56:19Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1338655056,
         "track_name": "Six Pack in 30 Days: Core, Abs"
       },
@@ -5091,7 +5413,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/video-compressor-save-space/id1422359394",
         "release_date": "2026-07-14T21:10:23Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 1422359394,
         "track_name": "Video compressor - save space"
       },
@@ -5204,7 +5526,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/webssh-sysadmin-toolbox/id497714887",
         "release_date": "2026-11-25T17:02:26Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 497714887,
         "track_name": "WebSSH - Sysadmin Toolbox"
       },
@@ -5293,7 +5615,7 @@
         },
         {
           "key": "paid_free",
-          "label": "Paid ($7.49) Free",
+          "label": "Paid ($14.99) Free",
           "color": "#e74c3c",
           "icon": "gift.fill"
         },
@@ -5313,11 +5635,11 @@
         "up_to_date": false,
         "update_available": true,
         "status": "update_available",
-        "price": "$7.49",
+        "price": "$14.99",
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/fl-studio-mobile/id432850619",
         "release_date": "2026-12-02T22:10:51Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:03-05:00",
         "track_id": 432850619,
         "track_name": "FL Studio Mobile"
       },
@@ -5433,7 +5755,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/calorie-counter-calory-ai/id1441252752",
         "release_date": "2026-12-02T16:10:42Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:03-05:00",
         "track_id": 1441252752,
         "track_name": "Calorie Counter - Calory AI"
       },
@@ -5544,7 +5866,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/photo-scan-app-by-photomyne/id1037784828",
         "release_date": "2026-11-29T08:40:39Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:03-05:00",
         "track_id": 1037784828,
         "track_name": "Photo Scan App by Photomyne"
       },
@@ -5653,7 +5975,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/merge-cooking/id1643509748",
         "release_date": "2026-12-02T04:14:58Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:04-05:00",
         "track_id": 1643509748,
         "track_name": "Merge Cooking\u00ae"
       },
@@ -5771,7 +6093,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/audio-editor-music-mixer/id1345937284",
         "release_date": "2026-12-01T19:43:53Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:03-05:00",
         "track_id": 1345937284,
         "track_name": "Audio Editor - Music Mixer"
       },
@@ -5886,7 +6208,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/oldroll-vintage-film-camera/id1570093460",
         "release_date": "2026-12-02T21:21:25Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:03-05:00",
         "track_id": 1570093460,
         "track_name": "OldRoll - Vintage Film Camera"
       },
@@ -5997,7 +6319,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/impulse-brain-training/id1451295827",
         "release_date": "2026-12-02T08:54:16Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:04-05:00",
         "track_id": 1451295827,
         "track_name": "Impulse - Brain Training"
       },
@@ -6107,7 +6429,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/draw-it/id1451505313",
         "release_date": "2026-07-23T11:44:49Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:04-05:00",
         "track_id": 1451505313,
         "track_name": "Draw it"
       },
@@ -6222,7 +6544,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/morpholio-trace-sketch-cad/id547274918",
         "release_date": "2026-12-03T13:10:58Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:04-05:00",
         "track_id": 547274918,
         "track_name": "Morpholio Trace - Sketch CAD"
       },
@@ -6344,7 +6666,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/phone-diagnostics/id1171677218",
         "release_date": "2026-10-26T13:34:26Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:05-05:00",
         "track_id": 1171677218,
         "track_name": "Phone Diagnostics"
       },
@@ -6458,7 +6780,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stretching-at-home-mobility/id1412615103",
         "release_date": "2026-10-22T02:07:59Z",
-        "checked_at": "2026-12-04T01:42:58-05:00",
+        "checked_at": "2026-12-04T19:43:05-05:00",
         "track_id": 1412615103,
         "track_name": "Stretching at Home, Mobility"
       },
@@ -6835,7 +7157,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v26.47)",
+          "label": "Needs Update (v26.49)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -6856,7 +7178,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.o-p-e-n.open",
-        "latest_version": "26.47",
+        "latest_version": "26.49",
         "repo_version": "26.46.1",
         "up_to_date": false,
         "update_available": true,
@@ -6864,8 +7186,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/open-breathwork-meditation/id1482725254",
-        "release_date": "2026-11-26T00:50:16Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "release_date": "2026-12-04T14:14:39Z",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 1482725254,
         "track_name": "Open: Breathwork + Meditation"
       },
@@ -6978,7 +7300,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/breeze-self-discovery-journey/id1450365119",
         "release_date": "2026-11-18T16:04:57Z",
-        "checked_at": "2026-12-04T01:42:59-05:00",
+        "checked_at": "2026-12-04T19:43:05-05:00",
         "track_id": 1450365119,
         "track_name": "Breeze: Self-Discovery Journey"
       },
@@ -7091,7 +7413,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/reveri-relief-in-minutes/id1547020650",
         "release_date": "2026-12-03T00:31:10Z",
-        "checked_at": "2026-12-04T01:42:59-05:00",
+        "checked_at": "2026-12-04T19:43:05-05:00",
         "track_id": 1547020650,
         "track_name": "Reveri: Relief in Minutes"
       },
@@ -7207,7 +7529,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/shinobi-read-learn-japanese/id6479197432",
         "release_date": "2026-11-25T22:59:57Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 6479197432,
         "track_name": "Shinobi: Read & Learn Japanese"
       },
@@ -7299,7 +7621,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:43:26-05:00"
+        "checked_at": "2026-12-04T23:44:21-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-28T22:50:28-05:00",
@@ -7392,7 +7714,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:43:26-05:00"
+        "checked_at": "2026-12-04T23:44:21-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-28T22:12:24-05:00",
@@ -7505,7 +7827,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/one-night-at-flumptys/id1536627815",
         "release_date": "2020-11-18T12:29:55Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 1536627815,
         "track_name": "One Night at Flumpty's"
       },
@@ -7613,7 +7935,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/ultimate-custom-night/id1499849161",
         "release_date": "2025-04-09T21:26:37Z",
-        "checked_at": "2026-12-04T01:43:02-05:00",
+        "checked_at": "2026-12-04T19:43:09-05:00",
         "track_id": 1499849161,
         "track_name": "Ultimate Custom Night"
       },
@@ -7721,7 +8043,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/five-nights-at-freddys/id912536422",
         "release_date": "2024-03-07T19:42:44Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 912536422,
         "track_name": "Five Nights at Freddy's"
       },
@@ -7835,7 +8157,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/five-nights-at-freddys-sl/id1189781891",
         "release_date": "2025-08-18T16:46:12Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 1189781891,
         "track_name": "Five Nights at Freddy's: SL"
       },
@@ -7943,7 +8265,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/five-nights-at-freddys-3/id973482987",
         "release_date": "2025-08-30T14:37:56Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 973482987,
         "track_name": "Five Nights at Freddy's 3"
       },
@@ -8051,7 +8373,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/five-nights-at-freddys-4/id1023146677",
         "release_date": "2023-10-21T20:00:09Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:19-05:00",
         "track_id": 1023146677,
         "track_name": "Five Nights at Freddy's 4"
       },
@@ -8159,7 +8481,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/five-nights-at-freddys-2/id941143328",
         "release_date": "2023-10-16T17:21:24Z",
-        "checked_at": "2026-12-04T01:43:10-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 941143328,
         "track_name": "Five Nights at Freddy's 2"
       },
@@ -8276,7 +8598,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/pou/id575154654",
         "release_date": "2026-11-25T22:16:19Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 575154654,
         "track_name": "Pou"
       },
@@ -8398,7 +8720,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/minecraft-play-with-friends/id479516143",
         "release_date": "2026-11-04T20:19:36Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 479516143,
         "track_name": "Minecraft: Play with Friends!"
       },
@@ -8516,7 +8838,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/clash-royale/id1053012308",
         "release_date": "2026-12-01T08:05:31Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 1053012308,
         "track_name": "Clash Royale"
       },
@@ -8626,7 +8948,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:43:26-05:00"
+        "checked_at": "2026-12-04T23:44:21-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-28T20:59:34-05:00",
@@ -8750,7 +9072,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/instagram/id389801252",
         "release_date": "2026-12-03T14:16:29Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 389801252,
         "track_name": "Instagram"
       },
@@ -8877,7 +9199,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stretch-stretching-mobility/id1565899308",
         "release_date": "2026-11-07T00:58:10Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 1565899308,
         "track_name": "Stretch: Stretching & Mobility"
       },
@@ -8997,7 +9319,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/video-up-video-editor-maker/id1585824635",
         "release_date": "2026-12-03T08:23:33Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 1585824635,
         "track_name": "Video Up! Video Editor & Maker"
       },
@@ -9111,7 +9433,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/yawn-alarms-morning-routine/id6473270731",
         "release_date": "2026-11-05T18:29:55Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 6473270731,
         "track_name": "Yawn: Alarms & Morning Routine"
       },
@@ -9221,7 +9543,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/eden-daily-routine-planner/id1589243137",
         "release_date": "2026-11-28T17:06:34Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 1589243137,
         "track_name": "Eden: Daily Routine Planner"
       },
@@ -9333,7 +9655,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/grounded-quit-weed-smoking/id1463294846",
         "release_date": "2026-11-08T01:26:42Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:21-05:00",
         "track_id": 1463294846,
         "track_name": "Grounded: Quit Weed Smoking"
       },
@@ -9446,7 +9768,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ai-background-remover-eraser/id6450694828",
         "release_date": "2026-12-02T07:51:21Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:21-05:00",
         "track_id": 6450694828,
         "track_name": "AI Background Remover - Eraser"
       },
@@ -9561,7 +9883,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sworkit-fitness-wellness-app/id527219710",
         "release_date": "2026-11-09T14:28:17Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:21-05:00",
         "track_id": 527219710,
         "track_name": "Sworkit Fitness & Wellness App"
       },
@@ -9677,7 +9999,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/grit-daily-habit-tracker/id6446997766",
         "release_date": "2026-11-09T14:58:19Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:21-05:00",
         "track_id": 6446997766,
         "track_name": "Grit: Daily Habit Tracker"
       },
@@ -9788,7 +10110,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ai-photo-generator-unblink/id1384198347",
         "release_date": "2026-12-01T04:02:56Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1384198347,
         "track_name": "AI Photo Generator: Unblink"
       },
@@ -9900,7 +10222,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/emphasis-flow-focus-timer/id733300214",
         "release_date": "2026-12-01T07:43:30Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 733300214,
         "track_name": "Emphasis: Flow & Focus Timer"
       },
@@ -10016,7 +10338,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/clear-minds-hypnotherapy/id1600470480",
         "release_date": "2026-11-25T07:11:27Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1600470480,
         "track_name": "Clear Minds - Hypnotherapy"
       },
@@ -10130,7 +10452,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/detail-ai-video-editor/id1673518618",
         "release_date": "2026-12-01T08:09:25Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1673518618,
         "track_name": "Detail: AI Video Editor"
       },
@@ -10245,7 +10567,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ahead-emotional-intelligence/id1570430177",
         "release_date": "2026-11-10T09:04:17Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1570430177,
         "track_name": "Ahead: Emotional Intelligence"
       },
@@ -10360,7 +10682,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/farout-hike-bike-paddle/id605447532",
         "release_date": "2026-12-02T17:49:12Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 605447532,
         "track_name": "FarOut: Hike, Bike, Paddle"
       },
@@ -10481,7 +10803,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/mytuner-radio-live-stations/id520502858",
         "release_date": "2026-11-11T09:09:43Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 520502858,
         "track_name": "myTuner Radio - Live Stations"
       },
@@ -10598,7 +10920,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/plantsnap-plant-scanner/id1451054346",
         "release_date": "2026-11-11T07:49:50Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1451054346,
         "track_name": "PlantSnap - Plant Scanner"
       },
@@ -10708,7 +11030,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/studycards/id1534325530",
         "release_date": "2026-11-12T10:46:41Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:22-05:00",
         "track_id": 1534325530,
         "track_name": "StudyCards"
       },
@@ -10820,7 +11142,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/awesome-habits-habit-tracker/id1514915737",
         "release_date": "2026-11-12T14:24:36Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1514915737,
         "track_name": "Awesome Habits: Habit Tracker"
       },
@@ -10936,7 +11258,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/balance-meditation-sleep/id1361356590",
         "release_date": "2026-11-30T16:06:03Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1361356590,
         "track_name": "Balance: Meditation & Sleep"
       },
@@ -11060,7 +11382,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/reframe-drink-less-thrive/id1485756576",
         "release_date": "2026-11-27T22:24:48Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1485756576,
         "track_name": "Reframe: Drink Less & Thrive"
       },
@@ -11140,7 +11462,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v5.4.4)",
+          "label": "Needs Update (v5.4.5)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -11161,7 +11483,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.tylerhillsman.Stickies",
-        "latest_version": "5.4.4",
+        "latest_version": "5.4.5",
         "repo_version": "5.4.3",
         "up_to_date": false,
         "update_available": true,
@@ -11169,8 +11491,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sticky-widgets/id1533254320",
-        "release_date": "2026-12-02T12:52:16Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "release_date": "2026-12-03T14:44:00Z",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1533254320,
         "track_name": "Sticky Widgets"
       },
@@ -11287,7 +11609,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/liftoff-ranked-gym-workouts/id6448081563",
         "release_date": "2026-12-02T22:41:39Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 6448081563,
         "track_name": "Liftoff - Ranked Gym Workouts"
       },
@@ -11395,7 +11717,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/chani-your-astrology-guide/id1532791252",
         "release_date": "2026-11-23T16:02:38Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1532791252,
         "track_name": "CHANI: Your Astrology Guide"
       },
@@ -11508,7 +11830,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/daygram-one-line-a-day-diary/id977949232",
         "release_date": "2026-12-03T19:29:34Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 977949232,
         "track_name": "DayGram - One Line a Day Diary"
       },
@@ -11622,7 +11944,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/musicharbor-track-new-music/id1440405750",
         "release_date": "2026-12-03T23:43:06Z",
-        "checked_at": "2026-12-04T01:43:12-05:00",
+        "checked_at": "2026-12-04T19:43:23-05:00",
         "track_id": 1440405750,
         "track_name": "MusicHarbor - Track New Music"
       },
@@ -11739,7 +12061,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/forza-live-soccer-hockey/id500138120",
         "release_date": "2026-12-03T07:50:55Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 500138120,
         "track_name": "Forza Live: Soccer & Hockey"
       },
@@ -11855,7 +12177,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/hours-tracker-time-tracking/id336456412",
         "release_date": "2026-11-24T15:13:16Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 336456412,
         "track_name": "Hours Tracker: Time Tracking"
       },
@@ -11969,7 +12291,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/persona-beauty-camera/id1561622206",
         "release_date": "2026-11-15T04:01:29Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1561622206,
         "track_name": "Persona: Beauty Camera"
       },
@@ -12086,7 +12408,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/best-brew-guide-filtru-coffee/id1150921819",
         "release_date": "2026-11-15T20:45:56Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1150921819,
         "track_name": "Best Brew Guide: Filtru Coffee"
       },
@@ -12199,7 +12521,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/paraphrasing-tool-rewriter/id6444105061",
         "release_date": "2026-12-01T19:44:57Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 6444105061,
         "track_name": "Paraphrasing Tool: Rewriter"
       },
@@ -12314,7 +12636,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/phlow-film-raw-pro-camera/id6443725551",
         "release_date": "2026-11-25T16:12:10Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 6443725551,
         "track_name": "Phlow: Film & RAW Pro Camera"
       },
@@ -12427,7 +12749,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/chatbot-ai-smart-search-bot/id6443633176",
         "release_date": "2026-12-01T18:28:02Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 6443633176,
         "track_name": "Chatbot AI: Smart Search Bot"
       },
@@ -12541,7 +12863,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/weather-on-the-way/id1471394318",
         "release_date": "2026-11-16T17:09:59Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1471394318,
         "track_name": "Weather on the Way"
       },
@@ -12655,7 +12977,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/planeenglish-arsim/id1461037185",
         "release_date": "2026-11-17T14:58:42Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1461037185,
         "track_name": "PlaneEnglish: ARSim"
       },
@@ -12768,7 +13090,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/solid-starts-baby-first-foods/id1564189151",
         "release_date": "2026-11-25T22:25:54Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1564189151,
         "track_name": "Solid Starts: Baby First Foods"
       },
@@ -12881,7 +13203,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/captions-ai-edits-your-video/id1541407007",
         "release_date": "2026-12-03T21:47:31Z",
-        "checked_at": "2026-12-04T01:43:13-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 1541407007,
         "track_name": "Captions: AI Edits Your Video"
       },
@@ -12997,7 +13319,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/parrotpal-calorie-tracker/id6462694790",
         "release_date": "2026-11-18T09:37:12Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 6462694790,
         "track_name": "ParrotPal: Calorie Tracker"
       },
@@ -13112,7 +13434,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/livity-sleep-health-tracker/id6498938838",
         "release_date": "2026-11-28T05:09:54Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:24-05:00",
         "track_id": 6498938838,
         "track_name": "Livity: Sleep & Health Tracker"
       },
@@ -13224,7 +13546,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457",
         "release_date": "2026-11-19T12:12:35Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 1628751457,
         "track_name": "Sunlitt: Sun Tracker & Seeker"
       },
@@ -13338,7 +13660,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/scanner-pro-scan-to-pdf/id333710667",
         "release_date": "2026-11-30T08:53:10Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 333710667,
         "track_name": "Scanner Pro - Scan to PDF"
       },
@@ -13456,7 +13778,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/oniri-your-dream-journal/id968737914",
         "release_date": "2026-11-19T10:42:03Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 968737914,
         "track_name": "Oniri - Your Dream Journal"
       },
@@ -13566,7 +13888,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/minutes-ai-meeting-note-taker/id6504206467",
         "release_date": "2026-11-19T11:52:46Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 6504206467,
         "track_name": "Minutes: AI Meeting Note Taker"
       },
@@ -13681,7 +14003,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/riverside-record-edit-share/id1554443872",
         "release_date": "2026-12-03T07:54:10Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 1554443872,
         "track_name": "Riverside: Record, Edit, Share"
       },
@@ -13795,7 +14117,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tappy-fidget-self-care-pet/id1492017640",
         "release_date": "2026-11-30T15:28:47Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 1492017640,
         "track_name": "Tappy: Fidget & Self-Care Pet"
       },
@@ -13882,7 +14204,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v1.25.4)",
+          "label": "Needs Update (v1.25.5)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -13903,7 +14225,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.thewayapp.mobile",
-        "latest_version": "1.25.4",
+        "latest_version": "1.25.5",
         "repo_version": "1.25.2",
         "up_to_date": false,
         "update_available": true,
@@ -13911,8 +14233,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/the-way-meditation-zen/id6459996442",
-        "release_date": "2026-11-25T22:37:50Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "release_date": "2026-12-03T21:09:18Z",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 6459996442,
         "track_name": "The Way: Meditation & Zen"
       },
@@ -13996,7 +14318,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v7.6.9)",
+          "label": "Needs Update (v7.7.0)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -14017,7 +14339,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.blockpuzzle.us.ios",
-        "latest_version": "7.6.9",
+        "latest_version": "7.7.0",
         "repo_version": "7.6.3",
         "up_to_date": false,
         "update_available": true,
@@ -14025,8 +14347,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/block-blast/id1617391485",
-        "release_date": "2026-12-03T02:21:59Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "release_date": "2026-12-04T06:56:34Z",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 1617391485,
         "track_name": "Block\u00a0Blast\uff01"
       },
@@ -14139,7 +14461,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/plusfinity-ai-study-better/id6466733829",
         "release_date": "2026-11-30T18:18:47Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 6466733829,
         "track_name": "Plusfinity AI - Study Better"
       },
@@ -14262,7 +14584,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/myswimpro-1-swim-workout-app/id994386450",
         "release_date": "2026-11-28T14:51:50Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:25-05:00",
         "track_id": 994386450,
         "track_name": "MySwimPro: #1 Swim Workout App"
       },
@@ -14482,7 +14804,7 @@
       "fullDate": "20261128185924",
       "size": 13674548,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/UnifiedDictionary_36.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/UnifiedDictionary_36.7_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/UnifiedDictionary_36.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bravolol.bravoLang.chineseDictionary.png",
@@ -14862,7 +15184,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/piano-star-tap-your-music/id1633015266",
         "release_date": "2026-11-18T05:36:09Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 1633015266,
         "track_name": "Piano Star - Tap Your Music"
       },
@@ -14936,7 +15258,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v7.2.0)",
+          "label": "Needs Update (v7.2.1)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -14957,7 +15279,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.aagame.aagame",
-        "latest_version": "7.2.0",
+        "latest_version": "7.2.1",
         "repo_version": "7.1.9",
         "up_to_date": false,
         "update_available": true,
@@ -14965,8 +15287,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/aa/id905852173",
-        "release_date": "2026-12-03T22:21:19Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "release_date": "2026-12-04T22:08:31Z",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 905852173,
         "track_name": "aa"
       },
@@ -15084,7 +15406,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/find-phone-device-tracker/id1669041518",
         "release_date": "2026-11-20T08:06:19Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 1669041518,
         "track_name": "Find Phone: Device Tracker"
       },
@@ -15192,7 +15514,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/cozy-couples-relationship-app/id6463766369",
         "release_date": "2026-11-21T01:35:27Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 6463766369,
         "track_name": "Cozy Couples: Relationship App"
       },
@@ -15312,7 +15634,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/youtube/id544007664",
         "release_date": "2026-11-22T17:10:41Z",
-        "checked_at": "2026-12-04T01:43:14-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 544007664,
         "track_name": "YouTube"
       },
@@ -15423,7 +15745,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/parking-jam-3d/id1498229533",
         "release_date": "2026-11-28T19:41:49Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 1498229533,
         "track_name": "Parking Jam 3D"
       },
@@ -16060,7 +16382,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:43:26-05:00"
+        "checked_at": "2026-12-04T23:44:21-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-24T17:29:22-05:00",
@@ -17800,7 +18122,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
         "release_date": "2026-12-03T06:57:04Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 324684580,
         "track_name": "Spotify: Music and Podcasts"
       },
@@ -18968,7 +19290,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stronger-gym-workout-planner/id1621719397",
         "release_date": "2026-12-03T14:12:47Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:26-05:00",
         "track_id": 1621719397,
         "track_name": "Stronger - Gym Workout Planner"
       },
@@ -19085,7 +19407,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/combyne-your-perfect-outfit/id989727742",
         "release_date": "2026-10-30T19:33:13Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 989727742,
         "track_name": "Combyne - your perfect Outfit"
       },
@@ -19199,7 +19521,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/obscura-pro-camera/id1579306989",
         "release_date": "2026-10-29T23:55:56Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1579306989,
         "track_name": "Obscura \u2014 Pro Camera"
       },
@@ -19324,7 +19646,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/yoga-by-mary/id1450832793",
         "release_date": "2026-11-06T20:46:25Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1450832793,
         "track_name": "Yoga+ by Mary"
       },
@@ -19441,7 +19763,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/carbon-macro-coach-tracker/id1437820611",
         "release_date": "2026-11-04T21:54:44Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1437820611,
         "track_name": "Carbon - Macro Coach & Tracker"
       },
@@ -19557,7 +19879,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/wechef-recipe-organizer/id6737542752",
         "release_date": "2026-12-02T22:04:40Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 6737542752,
         "track_name": "WeChef - Recipe Organizer"
       },
@@ -19665,7 +19987,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/imposter-game-party-edition/id6745120053",
         "release_date": "2026-11-25T09:18:50Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 6745120053,
         "track_name": "Imposter Game - Party Edition"
       },
@@ -19780,7 +20102,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/voloco-vocal-recording-studio/id1052970183",
         "release_date": "2026-12-01T19:19:21Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1052970183,
         "track_name": "Voloco: Vocal Recording Studio"
       },
@@ -19888,7 +20210,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/snoregym-reduce-your-snoring/id1433896990",
         "release_date": "2026-11-11T01:55:57Z",
-        "checked_at": "2026-12-04T01:43:15-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1433896990,
         "track_name": "SnoreGym : Reduce Your Snoring"
       },
@@ -19998,7 +20320,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/plant-identifier-leafsnap/id1487972880",
         "release_date": "2026-12-01T19:44:13Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1487972880,
         "track_name": "Plant Identifier: LeafSnap"
       },
@@ -20109,7 +20431,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/paku-air-quality-aqi-map/id1534130193",
         "release_date": "2026-11-11T03:01:34Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1534130193,
         "track_name": "Paku - Air Quality & AQI Map"
       },
@@ -20217,7 +20539,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/httpbot-api-http-client/id1232603544",
         "release_date": "2026-11-27T17:07:39Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1232603544,
         "track_name": "HTTPBot: API & HTTP Client"
       },
@@ -20336,7 +20658,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946",
         "release_date": "2026-12-01T08:51:43Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1499198946,
         "track_name": "Structured: Daily Planner Todo"
       },
@@ -20452,7 +20774,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/pov-disposable-camera-events/id1636032890",
         "release_date": "2026-11-12T15:41:32Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1636032890,
         "track_name": "POV \u2013 Disposable Camera Events"
       },
@@ -20567,7 +20889,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/veed-lite-quick-video-edits/id1634439688",
         "release_date": "2026-11-13T10:51:32Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1634439688,
         "track_name": "VEED Lite: Quick Video Edits"
       },
@@ -20685,7 +21007,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/offscreen-screen-time-control/id1474340105",
         "release_date": "2026-12-01T01:01:17Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1474340105,
         "track_name": "OffScreen: Screen Time Control"
       },
@@ -20799,7 +21121,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/vdit-ai-captions-subtitles/id1483410865",
         "release_date": "2026-11-30T19:09:58Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1483410865,
         "track_name": "VDIT: AI Captions & Subtitles"
       },
@@ -20915,7 +21237,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/imprint-visual-micro-learning/id1482780647",
         "release_date": "2026-12-01T21:52:46Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 1482780647,
         "track_name": "Imprint: Visual Micro Learning"
       },
@@ -21034,7 +21356,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747",
         "release_date": "2026-11-30T10:55:56Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 477967747,
         "track_name": "Fishbrain - Fishing App"
       },
@@ -21149,7 +21471,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/elevate-brain-training-games/id875063456",
         "release_date": "2026-12-02T16:41:41Z",
-        "checked_at": "2026-12-04T01:43:16-05:00",
+        "checked_at": "2026-12-04T19:43:27-05:00",
         "track_id": 875063456,
         "track_name": "Elevate - Brain Training Games"
       },
@@ -21267,7 +21589,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/dancebit-home-dance-workouts/id1542181484",
         "release_date": "2026-11-28T14:20:16Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1542181484,
         "track_name": "Dancebit: Home Dance Workouts"
       },
@@ -21389,7 +21711,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/rootd-panic-attacks-anxiety/id1289018369",
         "release_date": "2026-11-26T02:11:56Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1289018369,
         "track_name": "Rootd: Panic Attacks & Anxiety"
       },
@@ -21501,7 +21823,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/bend-stretching-flexibility/id1513988468",
         "release_date": "2026-11-26T07:36:59Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1513988468,
         "track_name": "Bend: Stretching & Flexibility"
       },
@@ -21611,7 +21933,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/intolive-live-wallpapers/id1061859052",
         "release_date": "2026-11-18T17:15:13Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1061859052,
         "track_name": "intoLive - Live Wallpapers"
       },
@@ -21725,7 +22047,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/12min-book-summaries-daily/id1177343870",
         "release_date": "2026-12-03T07:38:04Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1177343870,
         "track_name": "12min: Book Summaries Daily"
       },
@@ -21831,7 +22153,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tapekit-lab-of-top-widgets-gif/id1532641230",
         "release_date": "2026-12-02T18:02:46Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1532641230,
         "track_name": "TapeKit\u30fbLab of Top Widgets\u30fbGIF"
       },
@@ -21944,7 +22266,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/coconote-ai-note-taker/id6479320349",
         "release_date": "2026-12-02T07:19:57Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 6479320349,
         "track_name": "Coconote - AI Note Taker"
       },
@@ -22058,7 +22380,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/colourtone-photo-editor/id1383338239",
         "release_date": "2026-11-18T20:50:25Z",
-        "checked_at": "2026-12-04T01:43:17-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1383338239,
         "track_name": "Colourtone: Photo Editor"
       },
@@ -22170,7 +22492,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
         "release_date": "2026-12-01T12:00:39Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1289057196,
         "track_name": "SCRL: Photo Collage Maker"
       },
@@ -22264,7 +22586,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v8.44.3)",
+          "label": "Needs Update (v8.45.1)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -22285,7 +22607,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "gronda.gmbh",
-        "latest_version": "8.44.3",
+        "latest_version": "8.45.1",
         "repo_version": "8.43.2",
         "up_to_date": false,
         "update_available": true,
@@ -22293,8 +22615,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/gronda-recipes-for-chefs/id1164423781",
-        "release_date": "2026-11-30T09:06:24Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "release_date": "2026-12-04T08:21:45Z",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1164423781,
         "track_name": "Gronda: Recipes for Chefs"
       },
@@ -22407,7 +22729,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/dumb-phone-dp/id6504743503",
         "release_date": "2026-12-01T23:27:57Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 6504743503,
         "track_name": "Dumb Phone (dp)"
       },
@@ -22524,7 +22846,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/notecircle-to-do-list/id1528859917",
         "release_date": "2026-11-19T23:07:46Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1528859917,
         "track_name": "NoteCircle: To-Do List"
       },
@@ -22640,7 +22962,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/mealpreppro-planner-recipes/id1249805978",
         "release_date": "2026-12-03T02:32:36Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1249805978,
         "track_name": "MealPrepPro Planner & Recipes"
       },
@@ -22757,7 +23079,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/hiiker-the-hiking-maps-app/id1470810597",
         "release_date": "2026-11-25T04:34:28Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1470810597,
         "track_name": "HiiKER: The Hiking Maps App"
       },
@@ -22873,7 +23195,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/world-clock-time-zone-widget/id912698955",
         "release_date": "2026-11-26T07:06:45Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 912698955,
         "track_name": "World Clock Time Zone Widget"
       },
@@ -22983,7 +23305,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/habit-tracker-habitkit/id6443918070",
         "release_date": "2026-11-29T05:53:17Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 6443918070,
         "track_name": "Habit Tracker - HabitKit"
       },
@@ -23097,7 +23419,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/bunpo-language-learning/id1279720052",
         "release_date": "2026-12-03T01:39:21Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 1279720052,
         "track_name": "Bunpo: Language Learning"
       },
@@ -23212,7 +23534,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/days-countdown-widgets/id939368917",
         "release_date": "2026-12-02T23:02:47Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:28-05:00",
         "track_id": 939368917,
         "track_name": "Days \u2022 Countdown & Widgets"
       },
@@ -23292,7 +23614,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v3.12.86)",
+          "label": "Needs Update (v3.12.87)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -23313,7 +23635,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.vertventures.stella",
-        "latest_version": "3.12.86",
+        "latest_version": "3.12.87",
         "repo_version": "3.12.83",
         "up_to_date": false,
         "update_available": true,
@@ -23321,8 +23643,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/astra-life-advice/id6473748536",
-        "release_date": "2026-12-02T21:19:50Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "release_date": "2026-12-04T19:29:56Z",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 6473748536,
         "track_name": "Astra - Life Advice"
       },
@@ -23438,7 +23760,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stippl-trip-travel-planner/id6443617088",
         "release_date": "2026-12-02T07:47:20Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 6443617088,
         "track_name": "Stippl: Trip & Travel Planner"
       },
@@ -23549,7 +23871,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/napper-baby-sleep/id1491340863",
         "release_date": "2026-12-03T08:15:31Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1491340863,
         "track_name": "Napper - Baby Sleep"
       },
@@ -24444,7 +24766,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:39-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-22T18:52:49-05:00",
@@ -24555,7 +24877,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:39-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-20T22:14:48-05:00",
@@ -24666,7 +24988,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/survival-arena-tower-defense/id6720725666",
         "release_date": "2026-08-20T01:53:13Z",
-        "checked_at": "2026-12-04T01:43:18-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 6720725666,
         "track_name": "Survival Arena: Tower Defense"
       },
@@ -24779,7 +25101,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/os-maps-walk-hike-run-bike/id978307846",
         "release_date": "2026-11-25T15:59:12Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 978307846,
         "track_name": "OS Maps: Walk, Hike, Run, Bike"
       },
@@ -24883,7 +25205,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/traffic-rider/id951744068",
         "release_date": "2026-11-19T19:15:40Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 951744068,
         "track_name": "Traffic Rider"
       },
@@ -24996,7 +25318,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ship-simulator-boat-game/id6451137140",
         "release_date": "2026-04-24T18:30:27Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 6451137140,
         "track_name": "Ship Simulator: Boat Game"
       },
@@ -25106,7 +25428,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/race-arena-fall-car-battle/id1534304970",
         "release_date": "2026-10-12T13:44:43Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1534304970,
         "track_name": "Race Arena - Fall Car Battle"
       },
@@ -25216,7 +25538,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/farming-simulator-18/id1091224574",
         "release_date": "2026-03-25T08:47:04Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1091224574,
         "track_name": "Farming Simulator 18"
       },
@@ -25324,7 +25646,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/farming-simulator-16/id992051355",
         "release_date": "2026-03-23T08:28:56Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 992051355,
         "track_name": "Farming Simulator 16"
       },
@@ -25432,7 +25754,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/fullscreen-clock-flip-focus/id1403700342",
         "release_date": "2026-11-30T18:24:47Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1403700342,
         "track_name": "Fullscreen Clock: Flip & Focus"
       },
@@ -25543,7 +25865,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/wild-journey-nature-sounds/id1437268231",
         "release_date": "2022-02-21T22:25:16Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1437268231,
         "track_name": "Wild Journey - Nature Sounds"
       },
@@ -25656,7 +25978,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/mad-royale-io-tank-battle/id1632902412",
         "release_date": "2025-09-01T14:08:26Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1632902412,
         "track_name": "Mad Royale.io - Tank Battle"
       },
@@ -25760,7 +26082,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/human-to-cat-translator/id1125847588",
         "release_date": "2022-06-22T13:49:28Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1125847588,
         "track_name": "Human to Cat Translator"
       },
@@ -25871,7 +26193,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/notevision-sight-reading/id874386416",
         "release_date": "2026-11-20T21:55:48Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 874386416,
         "track_name": "Notevision - Sight Reading"
       },
@@ -25977,7 +26299,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/zombie-highway-2/id892092770",
         "release_date": "2024-04-27T14:34:04Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 892092770,
         "track_name": "Zombie Highway 2"
       },
@@ -26085,7 +26407,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/video-player-pip-and-more/id1610938825",
         "release_date": "2026-07-28T15:40:38Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1610938825,
         "track_name": "Video Player - PIP and more"
       },
@@ -26202,7 +26524,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tower-war-tactical-conquest/id1579356887",
         "release_date": "2026-11-30T23:17:36Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 1579356887,
         "track_name": "Tower War - Tactical Conquest"
       },
@@ -26308,7 +26630,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/vampire-survivors/id6444525702",
         "release_date": "2026-10-26T09:43:05Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:29-05:00",
         "track_id": 6444525702,
         "track_name": "Vampire Survivors"
       },
@@ -26422,7 +26744,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/easy-game-brain-puzzles/id1491764681",
         "release_date": "2026-05-01T11:56:05Z",
-        "checked_at": "2026-12-04T01:43:19-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1491764681,
         "track_name": "Easy Game - Brain Puzzles"
       },
@@ -26533,7 +26855,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/escape-time-puzzle-brain-game/id1483021623",
         "release_date": "2026-11-20T19:17:11Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1483021623,
         "track_name": "Escape Time: Puzzle Brain Game"
       },
@@ -26643,7 +26965,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/offroad-outlaws/id1286538410",
         "release_date": "2026-11-26T00:57:03Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1286538410,
         "track_name": "Offroad Outlaws"
       },
@@ -26754,7 +27076,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tank-stars/id1347123739",
         "release_date": "2026-11-20T19:28:02Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1347123739,
         "track_name": "Tank Stars"
       },
@@ -26867,7 +27189,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/enter-the-gungeon/id1100429641",
         "release_date": "2026-05-06T18:31:04Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1100429641,
         "track_name": "Enter the Gungeon"
       },
@@ -26982,7 +27304,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tds-tower-destiny-survive/id6480174499",
         "release_date": "2026-11-13T14:20:56Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 6480174499,
         "track_name": "TDS - Tower Destiny Survive"
       },
@@ -27093,7 +27415,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/paper-io-2/id1423046460",
         "release_date": "2026-12-03T10:15:49Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 1423046460,
         "track_name": "Paper.io 2"
       },
@@ -27203,7 +27525,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/bus-escape-traffic-jam/id6689516366",
         "release_date": "2026-12-03T17:01:27Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:30-05:00",
         "track_id": 6689516366,
         "track_name": "Bus Escape: Traffic Jam"
       },
@@ -27313,7 +27635,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/fort-guardian/id6736848868",
         "release_date": "2026-10-30T11:04:12Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 6736848868,
         "track_name": "Fort Guardian"
       },
@@ -27430,7 +27752,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/hidden-objects-the-journey/id1673457778",
         "release_date": "2026-01-14T13:08:44Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 1673457778,
         "track_name": "Hidden Objects - The Journey"
       },
@@ -27545,7 +27867,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/falou-fast-language-learning/id1460579936",
         "release_date": "2026-11-30T15:16:57Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 1460579936,
         "track_name": "Falou - Fast language learning"
       },
@@ -27653,7 +27975,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stick-war-saga/id1548764863",
         "release_date": "2026-11-29T12:33:14Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 1548764863,
         "track_name": "Stick War: Saga"
       },
@@ -27766,7 +28088,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/train-simulator-railroad-game/id1587704770",
         "release_date": "2026-04-24T18:29:30Z",
-        "checked_at": "2026-12-04T01:43:20-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 1587704770,
         "track_name": "Train Simulator: Railroad Game"
       },
@@ -27881,7 +28203,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sling-drift/id1377372413",
         "release_date": "2026-05-13T06:51:09Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:31-05:00",
         "track_id": 1377372413,
         "track_name": "Sling Drift"
       },
@@ -27991,7 +28313,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stone-grass-lawn-mower-game/id1606739002",
         "release_date": "2026-06-05T10:41:19Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1606739002,
         "track_name": "Stone Grass: Lawn Mower Game"
       },
@@ -28105,7 +28427,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/hunter-assassin/id1479587574",
         "release_date": "2026-09-04T14:14:30Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1479587574,
         "track_name": "Hunter Assassin"
       },
@@ -28212,7 +28534,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/horizon/id1351719370",
         "release_date": "2026-11-25T10:51:29Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1351719370,
         "track_name": "Horizon"
       },
@@ -28323,7 +28645,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/cash-inc-fame-fortune-game/id1270598321",
         "release_date": "2026-09-16T19:38:47Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1270598321,
         "track_name": "Cash, Inc. Fame & Fortune Game"
       },
@@ -28432,7 +28754,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stick-war-legacy/id1001780528",
         "release_date": "2026-12-02T18:23:05Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1001780528,
         "track_name": "Stick War: Legacy"
       },
@@ -28542,7 +28864,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/car-match-traffic-puzzle/id6504421808",
         "release_date": "2026-11-25T08:02:37Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 6504421808,
         "track_name": "Car Match - Traffic Puzzle"
       },
@@ -28650,7 +28972,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/dig-tycoon-idle-game/id1556056052",
         "release_date": "2026-10-26T20:05:12Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1556056052,
         "track_name": "Dig Tycoon - Idle Game"
       },
@@ -28765,7 +29087,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/race-master-3d-car-racing/id1579072162",
         "release_date": "2026-11-27T12:48:47Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1579072162,
         "track_name": "Race Master 3D: Car Racing"
       },
@@ -28876,7 +29198,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/brain-out-2-tricky-challenge/id6737890035",
         "release_date": "2026-11-20T00:40:35Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 6737890035,
         "track_name": "Brain Out 2 - Tricky Challenge"
       },
@@ -28994,7 +29316,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/proknockout-cut-paste-photos/id944665061",
         "release_date": "2026-12-02T01:27:03Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 944665061,
         "track_name": "ProKnockOut-Cut Paste Photos"
       },
@@ -29106,7 +29428,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/offline-games-no-wifi-games/id6448104157",
         "release_date": "2026-11-23T11:16:30Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 6448104157,
         "track_name": "Offline Games - No Wifi Games"
       },
@@ -29216,7 +29538,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/trading-game-stock-simulator/id1202332044",
         "release_date": "2026-11-01T22:33:19Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:32-05:00",
         "track_id": 1202332044,
         "track_name": "Trading Game: Stock Simulator"
       },
@@ -29327,7 +29649,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/dreams-your-dream-journal/id1225560667",
         "release_date": "2026-11-08T23:53:59Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:33-05:00",
         "track_id": 1225560667,
         "track_name": "Dreams: Your dream journal"
       },
@@ -29441,7 +29763,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/snorelab-record-your-snoring/id529443604",
         "release_date": "2026-11-30T09:46:16Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:33-05:00",
         "track_id": 529443604,
         "track_name": "SnoreLab : Record Your Snoring"
       },
@@ -29553,7 +29875,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/2-player-games-offline-games/id1465731199",
         "release_date": "2026-11-02T10:19:46Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:33-05:00",
         "track_id": 1465731199,
         "track_name": "2 Player Games : Offline Games"
       },
@@ -29666,7 +29988,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/voicepal-your-ai-ghostwriter/id6471552007",
         "release_date": "2026-11-24T15:16:25Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:33-05:00",
         "track_id": 6471552007,
         "track_name": "Voicepal: your AI Ghostwriter"
       },
@@ -29783,7 +30105,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/djay-dj-app-ai-mixer/id450527929",
         "release_date": "2026-11-10T06:09:44Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:33-05:00",
         "track_id": 450527929,
         "track_name": "djay - DJ App & AI Mixer"
       },
@@ -29894,7 +30216,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/recipe-keeper-saver-recify/id6738006990",
         "release_date": "2026-11-11T07:23:23Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 6738006990,
         "track_name": "Recipe Keeper & Saver - Recify"
       },
@@ -30004,7 +30326,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/adhd-noise-green-brown-pink/id1632615763",
         "release_date": "2026-11-24T05:09:49Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 1632615763,
         "track_name": "ADHD Noise: Green, Brown, Pink"
       },
@@ -30113,7 +30435,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/hill-climb-racing/id564540143",
         "release_date": "2026-11-24T06:25:26Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 564540143,
         "track_name": "Hill Climb Racing"
       },
@@ -30222,7 +30544,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/vocacircle-vocabulary-builder/id1613988730",
         "release_date": "2026-11-23T22:53:07Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 1613988730,
         "track_name": "VocaCircle: Vocabulary Builder"
       },
@@ -30336,7 +30658,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/crossword-master-word-puzzle/id6547858927",
         "release_date": "2026-11-16T08:48:14Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 6547858927,
         "track_name": "Crossword Master - Word Puzzle"
       },
@@ -30453,7 +30775,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/summary-ai-note-taker/id6670175056",
         "release_date": "2026-11-30T10:50:46Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 6670175056,
         "track_name": "Summary - AI Note Taker"
       },
@@ -30565,7 +30887,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/moneycircle-expense-budget/id1618265694",
         "release_date": "2026-11-17T22:54:48Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 1618265694,
         "track_name": "MoneyCircle: Expense & Budget"
       },
@@ -30681,7 +31003,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sunrise-sunset-time-solarwatch/id1191365122",
         "release_date": "2026-11-25T20:31:07Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 1191365122,
         "track_name": "Sunrise Sunset Time SolarWatch"
       },
@@ -30792,7 +31114,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/soundscape-focus-sleep-sounds/id6480119395",
         "release_date": "2026-11-27T09:41:15Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:35-05:00",
         "track_id": 6480119395,
         "track_name": "Soundscape: Focus Sleep Sounds"
       },
@@ -30908,7 +31230,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/365scores-live-sports-scores/id571801488",
         "release_date": "2026-11-30T08:16:02Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 571801488,
         "track_name": "365Scores: Live Sports Scores"
       },
@@ -31027,7 +31349,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/rest-fix-your-sleep-for-good/id1609977097",
         "release_date": "2026-12-02T12:56:42Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1609977097,
         "track_name": "Rest: Fix Your Sleep For Good"
       },
@@ -31137,7 +31459,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/visualmind-ai-mindmap-chatbot/id6502063885",
         "release_date": "2026-11-30T20:12:35Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 6502063885,
         "track_name": "VisualMind: AI MindMap/Chatbot"
       },
@@ -31251,7 +31573,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/i-am-sober/id672904239",
         "release_date": "2026-11-18T16:14:11Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 672904239,
         "track_name": "I Am Sober"
       },
@@ -31370,7 +31692,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/moneycoach-ai-budget-planner/id989642198",
         "release_date": "2026-12-02T05:36:06Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 989642198,
         "track_name": "MoneyCoach AI Budget Planner"
       },
@@ -31478,7 +31800,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/to-do-list-reminders-tasks/id1476066606",
         "release_date": "2026-11-25T16:09:18Z",
-        "checked_at": "2026-12-04T01:43:22-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1476066606,
         "track_name": "To Do List - Reminders & Tasks"
       },
@@ -31592,7 +31914,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sofascore-live-sports-scores/id1176147574",
         "release_date": "2026-12-01T14:35:25Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1176147574,
         "track_name": "Sofascore: Live Sports Scores"
       },
@@ -31706,7 +32028,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/photoroom-ai-photo-video/id1455009060",
         "release_date": "2026-12-02T08:36:36Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1455009060,
         "track_name": "Photoroom: AI Photo & Video"
       },
@@ -31812,7 +32134,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/apex-racer/id1668705222",
         "release_date": "2026-11-29T10:06:18Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1668705222,
         "track_name": "APEX Racer"
       },
@@ -31930,7 +32252,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/planta-plant-garden-care/id1410126781",
         "release_date": "2026-12-01T07:54:23Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1410126781,
         "track_name": "Planta: Plant & Garden Care"
       },
@@ -32046,7 +32368,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/scanner-app-genius-scan/id377672876",
         "release_date": "2026-11-17T07:40:09Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 377672876,
         "track_name": "Scanner App: Genius Scan"
       },
@@ -32172,7 +32494,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/intvl/id6472631698",
         "release_date": "2026-12-02T00:00:32Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 6472631698,
         "track_name": "INTVL"
       },
@@ -32252,10 +32574,10 @@
           "icon": "sparkles"
         },
         {
-          "key": "latest",
-          "label": "Latest Version",
-          "color": "#2ecc71",
-          "icon": "checkmark.seal.fill"
+          "key": "needs_update",
+          "label": "Needs Update (v1.8.8)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
         },
         {
           "key": "free",
@@ -32274,16 +32596,16 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "br.com.marcosatanaka.musicbox",
-        "latest_version": "1.8.7",
+        "latest_version": "1.8.8",
         "repo_version": "1.8.7",
-        "up_to_date": true,
-        "update_available": false,
-        "status": "up_to_date",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/musicbox-catalog-and-organize/id1614730313",
-        "release_date": "2026-11-18T01:31:44Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "release_date": "2026-12-03T23:45:15Z",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1614730313,
         "track_name": "MusicBox: Catalog and Organize"
       },
@@ -32410,7 +32732,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stepsapp-pedometer/id1037595083",
         "release_date": "2026-12-03T12:36:10Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1037595083,
         "track_name": "StepsApp Pedometer"
       },
@@ -32524,7 +32846,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/podcast-app/id1199070742",
         "release_date": "2026-12-02T14:04:12Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1199070742,
         "track_name": "Podcast App"
       },
@@ -32622,7 +32944,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:40-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-22T17:08:30-05:00",
@@ -32733,7 +33055,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:40-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-21T01:05:04-05:00",
@@ -32859,7 +33181,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/cash-app/id711923939",
         "release_date": "2026-11-30T17:00:43Z",
-        "checked_at": "2026-12-04T01:42:57-05:00",
+        "checked_at": "2026-12-04T19:43:02-05:00",
         "track_id": 711923939,
         "track_name": "Cash App"
       },
@@ -32979,7 +33301,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/invoice-simple-invoice-maker/id694831622",
         "release_date": "2026-12-01T15:50:44Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 694831622,
         "track_name": "Invoice Simple: Invoice Maker"
       },
@@ -33093,7 +33415,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/water-sort-puzzle/id1514542157",
         "release_date": "2026-11-18T04:41:12Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:36-05:00",
         "track_id": 1514542157,
         "track_name": "Water Sort Puzzle"
       },
@@ -33180,7 +33502,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v1.171)",
+          "label": "Needs Update (v1.172)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -33201,7 +33523,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.lyftaios",
-        "latest_version": "1.171",
+        "latest_version": "1.172",
         "repo_version": "1.169",
         "up_to_date": false,
         "update_available": true,
@@ -33209,8 +33531,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/lyfta-gym-workout-tracker/id6443740936",
-        "release_date": "2026-12-02T20:19:24Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "release_date": "2026-12-04T02:36:22Z",
+        "checked_at": "2026-12-04T19:43:37-05:00",
         "track_id": 6443740936,
         "track_name": "Lyfta: Gym & Workout Tracker"
       },
@@ -33327,7 +33649,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/my-perfect-hotel/id1635760774",
         "release_date": "2026-11-25T15:03:36Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:37-05:00",
         "track_id": 1635760774,
         "track_name": "My Perfect Hotel"
       },
@@ -33446,7 +33768,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/pillow-sleep-tracker/id878691772",
         "release_date": "2026-12-03T09:16:32Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 878691772,
         "track_name": "Pillow: Sleep Tracker"
       },
@@ -33527,7 +33849,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v2.4.2)",
+          "label": "Needs Update (v2.4.3)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -33548,7 +33870,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
-        "latest_version": "2.4.2",
+        "latest_version": "2.4.3",
         "repo_version": "2.4.1",
         "up_to_date": false,
         "update_available": true,
@@ -33556,8 +33878,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/musicsmart-liner-notes/id1512195368",
-        "release_date": "2026-11-29T18:27:59Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "release_date": "2026-12-03T23:44:54Z",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1512195368,
         "track_name": "MusicSmart - Liner Notes"
       },
@@ -33673,7 +33995,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/live-transcribe/id1471473738",
         "release_date": "2026-11-30T20:10:48Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1471473738,
         "track_name": "Live Transcribe"
       },
@@ -34073,7 +34395,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T07:10:15-05:00"
+        "checked_at": "2026-12-05T00:21:28-05:00"
       },
       "releaseType": "added",
       "addedDate": "2026-11-22T11:03:08-05:00",
@@ -34153,7 +34475,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v6.4.7)",
+          "label": "Needs Update (v6.4.8)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -34174,7 +34496,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.yadux.Speak4Me",
-        "latest_version": "6.4.7",
+        "latest_version": "6.4.8",
         "repo_version": "6.4.6",
         "up_to_date": false,
         "update_available": true,
@@ -34182,8 +34504,8 @@
         "price": "Free",
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/speak4me-text-to-speech-reader/id894460403",
-        "release_date": "2026-11-30T10:44:56Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "release_date": "2026-12-03T22:13:16Z",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 894460403,
         "track_name": "Speak4Me Text to Speech Reader"
       },
@@ -34297,7 +34619,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/dune/id1291851950",
         "release_date": "2026-11-30T01:11:57Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1291851950,
         "track_name": "Dune!"
       },
@@ -34410,7 +34732,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/bill-tracker-pro-budget-saver/id1059461492",
         "release_date": "2026-11-27T06:43:01Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1059461492,
         "track_name": "Bill Tracker Pro: Budget Saver"
       },
@@ -34525,7 +34847,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/happy-glass/id1425793208",
         "release_date": "2026-09-10T18:47:12Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1425793208,
         "track_name": "Happy Glass"
       },
@@ -34642,7 +34964,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/crossy-road/id924373886",
         "release_date": "2026-11-15T22:52:52Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 924373886,
         "track_name": "Crossy Road"
       },
@@ -34719,7 +35041,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v1.4.1)",
+          "label": "Needs Update (v1.4.2)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -34740,7 +35062,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.snowman.altos-odyssey",
-        "latest_version": "1.4.1",
+        "latest_version": "1.4.2",
         "repo_version": "1.3.0",
         "up_to_date": false,
         "update_available": true,
@@ -34748,8 +35070,8 @@
         "price": "$4.99",
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/altos-odyssey/id1182456409",
-        "release_date": "2026-11-02T07:31:04Z",
-        "checked_at": "2026-12-04T01:43:21-05:00",
+        "release_date": "2026-12-04T01:56:28Z",
+        "checked_at": "2026-12-04T19:43:38-05:00",
         "track_id": 1182456409,
         "track_name": "Alto's Odyssey"
       },
@@ -34859,7 +35181,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tomb-of-the-mask-pixel-maze/id1057889290",
         "release_date": "2026-10-22T11:31:56Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 1057889290,
         "track_name": "Tomb of the Mask: Pixel Maze"
       },
@@ -34959,7 +35281,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/traffic-racer/id547101139",
         "release_date": "2025-12-17T20:27:21Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 547101139,
         "track_name": "Traffic Racer"
       },
@@ -35065,7 +35387,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/smash-hit/id603527166",
         "release_date": "2026-04-07T06:28:18Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 603527166,
         "track_name": "Smash Hit"
       },
@@ -35190,7 +35512,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ifttt-ai-automation-made-easy/id660944635",
         "release_date": "2026-11-19T10:10:01Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 660944635,
         "track_name": "IFTTT.ai: Automation made easy"
       },
@@ -35296,7 +35618,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/vocal-remover-ai-separator/id6535669222",
         "release_date": "2026-08-25T12:33:25Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 6535669222,
         "track_name": "Vocal Remover & AI Separator"
       },
@@ -35409,7 +35731,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/ai-song-maker-soniva-music/id6502906463",
         "release_date": "2026-11-30T19:18:56Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 6502906463,
         "track_name": "AI Song Maker - Soniva Music"
       },
@@ -35520,7 +35842,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/elevenreader-read-books-aloud/id6479373050",
         "release_date": "2026-12-01T19:22:21Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6479373050,
         "track_name": "ElevenReader: Read Books Aloud"
       },
@@ -35634,7 +35956,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/incognito-private-browser/id1490656387",
         "release_date": "2026-10-12T17:23:16Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1490656387,
         "track_name": "Incognito \u2014 Private Browser"
       },
@@ -35750,7 +36072,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/egg-inc/id993492744",
         "release_date": "2026-08-22T17:33:10Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 993492744,
         "track_name": "Egg, Inc."
       },
@@ -35866,7 +36188,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/gold-digger-frvr-deep-mining/id1537809296",
         "release_date": "2025-06-12T16:00:32Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1537809296,
         "track_name": "Gold Digger FRVR - Deep Mining"
       },
@@ -35979,7 +36301,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/reverse-image-search-ai-lens/id1003144513",
         "release_date": "2026-09-20T11:54:25Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1003144513,
         "track_name": "Reverse Image Search & AI Lens"
       },
@@ -36090,7 +36412,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/napbot-auto-sleep-tracker/id1476436116",
         "release_date": "2025-09-11T16:49:17Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1476436116,
         "track_name": "NapBot - Auto Sleep Tracker"
       },
@@ -36198,7 +36520,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/parcel-delivery-tracking/id375589283",
         "release_date": "2026-11-16T18:50:21Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 375589283,
         "track_name": "Parcel - Delivery Tracking"
       },
@@ -37100,7 +37422,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/procreate-pocket/id916366645",
         "release_date": "2026-12-02T01:58:30Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 916366645,
         "track_name": "Procreate Pocket"
       },
@@ -37219,7 +37541,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:40-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-21T00:51:10-05:00",
@@ -37323,7 +37645,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/mini-metro/id1550663539",
         "release_date": "2026-10-21T21:09:02Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1550663539,
         "track_name": "Mini Metro+"
       },
@@ -37434,7 +37756,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/turmoil/id6446276883",
         "release_date": "2026-06-17T21:49:01Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6446276883,
         "track_name": "Turmoil+"
       },
@@ -37771,12 +38093,6 @@
       "type": 1,
       "badges": [
         {
-          "key": "new_release",
-          "label": "New Release",
-          "color": "#f59e0b",
-          "icon": "sparkles"
-        },
-        {
           "key": "needs_update",
           "label": "Needs Update (v1.0.164)",
           "color": "#f39c12",
@@ -37808,7 +38124,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/voice-recorder-ai-notes-spiik/id6451387537",
         "release_date": "2026-12-03T13:03:02Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6451387537,
         "track_name": "Voice Recorder AI Notes: Spiik"
       },
@@ -37881,12 +38197,6 @@
       "type": 1,
       "badges": [
         {
-          "key": "new_release",
-          "label": "New Release",
-          "color": "#f59e0b",
-          "icon": "sparkles"
-        },
-        {
           "key": "needs_update",
           "label": "Needs Update (v35.81)",
           "color": "#f39c12",
@@ -37918,7 +38228,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/magic-sort/id6499209744",
         "release_date": "2026-11-30T07:19:45Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6499209744,
         "track_name": "Magic Sort!"
       },
@@ -38044,7 +38354,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/instagram/id389801252",
         "release_date": "2026-12-03T14:16:29Z",
-        "checked_at": "2026-12-04T01:43:11-05:00",
+        "checked_at": "2026-12-04T19:43:20-05:00",
         "track_id": 389801252,
         "track_name": "Instagram"
       },
@@ -38130,12 +38440,6 @@
       "type": 1,
       "badges": [
         {
-          "key": "new_release",
-          "label": "New Release",
-          "color": "#f59e0b",
-          "icon": "sparkles"
-        },
-        {
           "key": "needs_update",
           "label": "Needs Update (v12.49)",
           "color": "#f39c12",
@@ -38167,7 +38471,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/x/id333903271",
         "release_date": "2026-12-02T10:10:10Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 333903271,
         "track_name": "X"
       },
@@ -38280,7 +38584,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:39-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-20T22:14:48-05:00",
@@ -39766,7 +40070,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/cooking-diary-restaurant-game/id1214763610",
         "release_date": "2026-12-02T02:43:34Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 1214763610,
         "track_name": "Cooking Diary\u00ae Restaurant Game"
       },
@@ -40002,7 +40306,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/sea-battle-2/id913173849",
         "release_date": "2026-11-27T06:07:02Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 913173849,
         "track_name": "Sea Battle 2"
       },
@@ -40114,7 +40418,7 @@
         "is_paid": false,
         "store_url": null,
         "release_date": null,
-        "checked_at": "2026-12-04T06:44:40-05:00"
+        "checked_at": "2026-12-04T23:45:29-05:00"
       },
       "releaseType": "updated",
       "addedDate": "2026-11-16T08:01:22-05:00",
@@ -40230,7 +40534,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
         "release_date": "2026-11-30T23:41:57Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 835599320,
         "track_name": "TikTok - Videos, Shop & LIVE"
       },
@@ -40345,7 +40649,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/roblox/id431946152",
         "release_date": "2026-12-02T18:11:17Z",
-        "checked_at": "2026-12-04T01:43:24-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 431946152,
         "track_name": "Roblox"
       },
@@ -41185,7 +41489,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/terraria/id640364616",
         "release_date": "2026-12-01T15:07:42Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 640364616,
         "track_name": "Terraria"
       },
@@ -41750,7 +42054,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/my-dear-farm/id6668861713",
         "release_date": "2026-11-10T15:58:20Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6668861713,
         "track_name": "My Dear Farm+"
       },
@@ -41850,7 +42154,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/stardew-valley/id6449264810",
         "release_date": "2025-06-05T16:38:30Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:44-05:00",
         "track_id": 6449264810,
         "track_name": "Stardew Valley+"
       },
@@ -41950,7 +42254,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/stardew-valley/id1406710800",
         "release_date": "2026-03-19T00:31:54Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:45-05:00",
         "track_id": 1406710800,
         "track_name": "Stardew Valley"
       },
@@ -42051,7 +42355,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/getting-over-it/id1319618742",
         "release_date": "2021-07-26T14:27:13Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:45-05:00",
         "track_id": 1319618742,
         "track_name": "Getting Over It"
       },
@@ -42159,7 +42463,7 @@
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
         "release_date": "2026-10-29T03:15:39Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:45-05:00",
         "track_id": 932747118,
         "track_name": "Shadowrocket"
       },
@@ -42264,7 +42568,7 @@
         "is_paid": false,
         "store_url": "https://apps.apple.com/us/app/brain-test-tricky-puzzles/id1486214495",
         "release_date": "2026-11-19T09:24:36Z",
-        "checked_at": "2026-12-04T01:43:25-05:00",
+        "checked_at": "2026-12-04T19:43:45-05:00",
         "track_id": 1486214495,
         "track_name": "Brain Test: Tricky Puzzles"
       },
@@ -42351,7 +42655,7 @@
         },
         {
           "key": "needs_update",
-          "label": "Needs Update (v10.0.450+2700)",
+          "label": "Needs Update (v10.0.500+2750)",
           "color": "#f39c12",
           "icon": "arrow.triangle.2.circlepath"
         },
@@ -42378,7 +42682,7 @@
         "checked": true,
         "found": true,
         "bundleIdentifier": "com.alpinquest.app",
-        "latest_version": "10.0.450+2700",
+        "latest_version": "10.0.500+2750",
         "repo_version": "10.0.200+2500",
         "up_to_date": false,
         "update_available": true,
@@ -42386,8 +42690,8 @@
         "price": "$9.99",
         "is_paid": true,
         "store_url": "https://apps.apple.com/us/app/alpin-quest-pro-outdoor-gps/id6760764479",
-        "release_date": "2026-11-28T18:53:55Z",
-        "checked_at": "2026-12-04T01:43:23-05:00",
+        "release_date": "2026-12-03T18:46:41Z",
+        "checked_at": "2026-12-04T19:43:43-05:00",
         "track_id": 6760764479,
         "track_name": "Alpin Quest PRO \u2013 Outdoor GPS"
       },
@@ -134750,7 +135054,7 @@
       "fullDate": "20260423031403",
       "size": 4068882,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-04-2026/NFCTools_2.37_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-04-2026/NFCTools_2.37_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/NFCTools_2.37_Pro_@thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wakdev.wdnfc.png",
@@ -258555,7 +258859,7 @@
       "fullDate": "20250905041046",
       "size": 2876027,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/Linkjar_1.9_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Linkjar_1.9_Pro_@thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-09-2025/Linkjar_1.9_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ventures.bench.linkjar-ios.png",
@@ -278353,28 +278657,44 @@
       ]
     },
     {
-      "beta": false,
       "name": "Flycast",
       "bundleIdentifier": "com.flyinghead.Flycast",
       "developerName": "Flyinghead",
       "subtitle": "Dreamcast, Naomi and Atomiswave emulator.",
-      "version": "v2.5",
-      "versionDate": "2025-05-07T11:36:00+02:00",
-      "versionDescription": "DCNet support, new on-screen gamepad",
-      "downloadURL": "https://github.com/flyinghead/flycast/releases/download/v2.5/Flycast-2.5.ipa",
-      "localizedDescription": "Flycast is a Dreamcast, Naomi, Naomi 2 and Atomiswave emulator.",
+      "localizedDescription": "DCNet support, new on-screen gamepad",
       "iconURL": "https://github.com/flyinghead/flycast/raw/master/shell/linux/flycast.png",
       "tintColor": "9b54fd",
-      "size": 8161611,
       "screenshotURLs": [
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot1.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot2.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot3.png"
+        "https://i.imgur.com/47KjD5a.png",
+        "https://i.imgur.com/MfhD1h1.png",
+        "https://i.imgur.com/wO88IVP.png"
       ],
-      "__source": "https://flyinghead.github.io/flycast-builds/altstore.json",
-      "__mirrors": [
-        "https://quarksources.github.io/quantumsource.json"
-      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": [
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Flycast uses the local network to find and communicate with AltServer."
+          },
+          {
+            "name": "Microphone",
+            "usageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone"
+          },
+          {
+            "name": "PhotoLibraryAdd",
+            "usageDescription": "Flycast can save screenshots to your Photo library."
+          }
+        ]
+      },
+      "beta": false,
+      "version": "v2.5",
+      "date": "2025-05-07T11:36:00+02:00",
+      "downloadURL": "https://github.com/flyinghead/flycast/releases/download/v2.5/Flycast-2.5.ipa",
+      "size": 8161611,
+      "sha256": "cd0ab6cddf5e93cb278f9ebb09ec6f5035153fe282c145bb077559ec4312e6d2",
+      "versionDate": "2025-05-07T11:36:00+02:00",
+      "__source": "https://quarksources.github.io/quantumsource.json",
+      "__mirrors": [],
       "__stores": [
         "AltStore"
       ]
@@ -292245,7 +292565,7 @@
       "version": "1.9.2.",
       "versionDate": "2024-10-14",
       "size": 147136,
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/TrollSpeed-1.9.2.tipa",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TrollSpeed/TrollSpeed-1.9.2.tipa",
       "developerName": "Lessica",
       "localizedDescription": "Displays upload and download speeds beneath the status bar. Work on all iOS versions compatible with TrollStore. Note: on iOS 16 and above, \"Developer Mode\" needs to be activated.\nLast updated: 06-21-2024\nStatus: \u2705",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ch.xxtou.hudapp.png",
@@ -292895,7 +293215,7 @@
       "version": "1.2.1",
       "versionDate": "2024-10-14",
       "size": 76865,
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TrollLEDs/TrollLEDs-1.2.1.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/TrollLEDs-1.2.1.ipa",
       "developerName": "PoomSmart",
       "localizedDescription": "Control individual flashlight LEDs. Note: Refer to the original GitHub repository to find the list of supported devices.\nLast updated: 02-04-2024\nStatus: \u2705",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.ps.TrollLEDs.png",
@@ -319789,7 +320109,7 @@
       "version": "1.0",
       "versionDate": "2024-09-27",
       "size": 2187660,
-      "downloadURL": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/files/Aidoku.ipa",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Aidoku/Aidoku.ipa",
       "developerName": "Aidoku",
       "localizedDescription": "Webtoon/manga browser\nLast updated: 05-13-2024\nStatus: \u2705",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/xyz.skitty.Aidoku.png",
